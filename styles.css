@@ -86,3 +86,4 @@ dialog::backdrop{background:#1b0a12b0}
 @media(max-width:760px){.topbar{height:64px;padding:0 16px}.brand{gap:7px}.brand-mark{width:29px;height:29px}.brand-name{font-size:39px}.brand-caption,.brand-divider,.help-button span{display:none}.top-actions{gap:8px}.primary{font-size:12px;padding:9px 10px}.shell{padding:20px 14px}.intro-copy{display:none}.intro{margin-bottom:16px}.studio{display:flex;flex-direction:column;gap:14px}.preview{position:static;width:100%;order:-1}.editor{width:100%}.stage{min-height:0;padding:18px 24px}.card{width:min(100%,390px)}.stage-spark{display:none}.preview-head,.preview-foot{padding:10px 13px}}
 @media(prefers-reduced-motion:reduce){.card.shimmer:after{animation:none;display:none}}
 
+.undo-reset{border:0;background:none;color:#f1d399;text-decoration:underline;font-size:inherit;padding:0 4px}.primary:disabled{opacity:.65;cursor:wait}
